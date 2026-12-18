@@ -15,7 +15,7 @@
 dsh plugin --profile <profile> add dsh-xiaojing
 ```
 
-也可以填精确版本（`dsh-xiaojing@0.4.1`）钉住版本。装完重开 DSH，宠物会出现在桌面上。
+也可以填精确版本（`dsh-xiaojing@0.5.0`）钉住版本。装完重开 DSH，宠物会出现在桌面上。
 
 ## 主要功能
 
@@ -27,7 +27,7 @@ dsh plugin --profile <profile> add dsh-xiaojing
 
 ## 环境要求
 
-- DeepSeek Harness 0.2.x（桌面版自带运行时）
+- DeepSeek Harness 0.2.x – 0.3.x（`< 0.4.0`，含 0.3.0-rc.4；桌面版自带运行时）
 - Node.js ≥ 22.12（命令行安装时）
 
 ## 许可
